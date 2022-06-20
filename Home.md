@@ -1,6 +1,6 @@
 # LIVE
 
-LIVE, the LIVE Interactive VDR Environment, allows a comfortable operation of VDR and some of its plugins trough a web interface.
+LIVE, the _LIVE Interactive VDR Environment_, allows a comfortable operation of VDR and some of its plugins trough a web interface.
 
 Unlike external programs, which communicate with VDR and its plugins through the SVDRP interface, LIVE has direct access to the internal data structures of VDR. This makes LIVE very fast.
 
